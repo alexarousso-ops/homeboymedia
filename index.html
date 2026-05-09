@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homeboy Media</title>
+  <meta name="description" content="A studio built from the inside out. A social enterprise of Homeboy Industries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --gold: #c9a84c;
+      --silver: #c8c8d0;
+      --silver-dim: #8a8a96;
+      --black: #0a0a0a;
+      --white: #ffffff;
+      --font: 'Clash Display', Arial, sans-serif;
+    }
+    body {
+      background: var(--black);
+      color: var(--silver);
+      font-family: var(--font);
+      min-height: 100vh;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 4rem 5rem;
+      position: relative;
+      background: linear-gradient(135deg, #0a0a0a 0%, #18181c 40%, #111113 100%);
+      overflow: hidden;
+    }
+    /* Decorative gold line accent */
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px;
+      height: 100%;
+      background: linear-gradient(to bottom, var(--gold), transparent);
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 3rem;
+    }
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .logo-mark svg {
+      width: 26px;
+      height: 26px;
+    }
+    .logo-name {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+
+    .eyebrow {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .hero-title {
+      font-size: clamp(3rem, 6vw, 5.5rem);
+      font-weight: 700;
+      line-height: 0.95;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      font-size: 1rem;
+      color: var(--silver);
+      line-height: 1.7;
+      max-width: 500px;
+      margin-bottom: 3rem;
+      border-left: 3px solid var(--gold);
+      padding-left: 1.25rem;
+      font-family: Georgia, serif;
+      font-weight: 400;
+    }
+
+    /* LINK CARDS */
+    .link-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      max-width: 480px;
+    }
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 8px;
+      padding: 1.1rem 1.5rem;
+      text-decoration: none;
+      transition: background 0.2s, border-color 0.2s, transform 0.15s;
+      cursor: pointer;
+    }
+    .link-card:hover {
+      background: rgba(201,168,76,0.1);
+      border-color: rgba(201,168,76,0.5);
+      transform: translateX(4px);
+    }
+    .link-card-label {
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.2rem;
+    }
+    .link-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .link-card-arrow {
+      color: var(--gold);
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      margin-left: 1rem;
+    }
+    .link-card--event {
+      background: rgba(201,168,76,0.1);
+      border-color: rgba(201,168,76,0.4);
+    }
+    .link-card--event:hover {
+      background: rgba(201,168,76,0.18);
+      border-color: var(--gold);
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 1.5rem 5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(201,168,76,0.12);
+    }
+    .footer-tag { font-size: 0.68rem; letter-spacing: 0.06em; color: var(--silver-dim); }
+    .footer-contact { font-size: 0.68rem; color: var(--gold); text-decoration: none; }
+
+    @media (max-width: 768px) {
+      .hero { padding: 2.5rem 1.5rem 3rem; }
+      footer { padding: 1.5rem; flex-direction: column; gap: 0.5rem; text-align: center; }
+      .link-cards { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="logo-wrap">
+    <div class="logo-mark">
+      <svg viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text x="3" y="20" font-family="Arial" font-weight="900" font-size="18" fill="#0a0a0a">HM</text>
+      </svg>
+    </div>
+    <span class="logo-name">Homeboy Media</span>
+  </div>
+
+  <p class="eyebrow">A Social Enterprise of Homeboy Industries</p>
+  <h1 class="hero-title">Built From<br/>the Inside Out</h1>
+  <p class="hero-sub">A studio developing original IP, training justice-impacted creators, and building a new paradigm for who gets to tell their own story.</p>
+
+  <div class="link-cards">
+
+    <a href="https://www.perplexity.ai/computer/a/homeboy-media-7j7C1Gw4TrK6kIwErecE2Q" target="_blank" class="link-card">
+      <div>
+        <p class="link-card-label">Full Overview</p>
+        <p class="link-card-title">The Homeboy Media Deck</p>
+      </div>
+      <span class="link-card-arrow">→</span>
+    </a>
+
+    <a href="https://www.perplexity.ai/computer/a/homeboy-media-opinion-NmlxLVl5TjOumYhBJneH6g" target="_blank" class="link-card">
+      <div>
+        <p class="link-card-label">The Industry Case</p>
+        <p class="link-card-title">Why the Industry Should Pay Attention</p>
+      </div>
+      <span class="link-card-arrow">→</span>
+    </a>
+
+    <a href="https://www.perplexity.ai/computer/a/homeboy-media-built-haoLHpQPTTixU8qX3_FxJA" target="_blank" class="link-card">
+      <div>
+        <p class="link-card-label">Our Story</p>
+        <p class="link-card-title">Built From the Inside Out</p>
+      </div>
+      <span class="link-card-arrow">→</span>
+    </a>
+
+    <a href="https://www.perplexity.ai/computer/a/homeboy-media-may14-gUk3Xpu2R0Ky0VubY7EkQg" target="_blank" class="link-card link-card--event">
+      <div>
+        <p class="link-card-label">May 14, 2026 · You're Invited</p>
+        <p class="link-card-title">An Evening On-Set, In-House</p>
+      </div>
+      <span class="link-card-arrow">→</span>
+    </a>
+
+    <a href="mailto:info@homeboymedia.com?subject=Homeboy%20Media%20Inquiry" class="link-card">
+      <div>
+        <p class="link-card-label">Get in Touch</p>
+        <p class="link-card-title">info@homeboymedia.com</p>
+      </div>
+      <span class="link-card-arrow">→</span>
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <span class="footer-tag">A social enterprise of Homeboy Industries · Built from the inside out.</span>
+  <a href="mailto:info@homeboymedia.com" class="footer-contact">info@homeboymedia.com</a>
+</footer>
+
+</body>
+</html>
